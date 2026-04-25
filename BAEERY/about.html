@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Bakery Story</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html"><h2>🍞 BAKERY</h2></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-bars"></i> About</a></li>
+                <li><a href="blog.html"><i class="fa-brands fa-blogger"></i> Blog</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-square-phone"></i> Contact</a></li>
+            </ul>
+            <div class="btn">
+                <a href="menu.html">Order Now <i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Our Story</h1>
+            <p>Baking with passion since 2020 🥖</p>
+        </section>
+
+        <section class="about-page">
+            <div class="container">
+                <div class="about-story">
+                    <div class="about-story-text">
+                        <h2>The Bakery Story</h2>
+                        <p>Founded in 2020, our bakery started with a simple belief: everyone deserves fresh, handmade bread made with love and quality ingredients. What began as a small neighborhood bakery has grown into a beloved destination for artisan breads, decadent pastries, and custom celebration cakes.</p>
+                        <p>We wake up every morning at 4 AM to start the dough, ensuring every loaf that comes out of our oven is perfectly baked, crusty on the outside, and soft on the inside. No shortcuts, no preservatives – just pure baking passion.</p>
+                        <p>Today, we're proud to serve our community with freshly baked goods that bring smiles to faces. From our family to yours, welcome to Bakery.</p>
+                    </div>
+                    <div class="about-story-img">
+                        <img src="images/background.jpg" alt="Our Bakery">
+                    </div>
+                </div>
+
+                <div class="about-values">
+                    <div class="container">
+                        <h2 class="section-title">Our Values</h2>
+                        <div class="values-grid">
+                            <div class="value-card">
+                                <i class="fa-solid fa-seedling"></i>
+                                <h3>Quality Ingredients</h3>
+                                <p>We source only the finest flour, butter, and fresh produce.</p>
+                            </div>
+                            <div class="value-card">
+                                <i class="fa-solid fa-hand-sparkles"></i>
+                                <h3>Handcrafted</h3>
+                                <p>Every item is made by hand – no machines, just love.</p>
+                            </div>
+                            <div class="value-card">
+                                <i class="fa-solid fa-clock"></i>
+                                <h3>Baked Fresh Daily</h3>
+                                <p>Nothing sits overnight – always baked fresh every morning.</p>
+                            </div>
+                            <div class="value-card">
+                                <i class="fa-solid fa-heart"></i>
+                                <h3>Community First</h3>
+                                <p>We give back to the neighborhood that supports us.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-section">
+                    <h2 class="section-title">Meet Our Bakers</h2>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <img src="images/img1.png" alt="Chef Sarah">
+                            <h3>Sarah Johnson</h3>
+                            <p>Head Baker</p>
+                        </div>
+                        <div class="team-card">
+                            <img src="images/img2.png" alt="Chef Michael">
+                            <h3>Michael Chen</h3>
+                            <p>Pastry Chef</p>
+                        </div>
+                        <div class="team-card">
+                            <img src="images/img3.png" alt="Chef Emma">
+                            <h3>Emma Rodriguez</h3>
+                            <p>Cake Artist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>🍪 Get Your Freshly Baked Treats Today 🍪</h2>
+        <div class="loc">
+            <h3><i class="fa-solid fa-truck-fast"></i> Same-Day Delivery</h3>
+            <h3><i class="fa-solid fa-location-dot"></i> Local Pickup Available</h3>
+        </div>
+        <h3><i class="fa-solid fa-clock"></i> Order by 5 PM – Get it Tomorrow</h3>
+        <div class="bt">
+            <a href="menu.html">Order Fresh Today <i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BAKERY | Freshly Baked with ❤️</p>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        mobileMenu.addEventListener('click', () => navLinks.classList.toggle('active'));
+
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) backToTop.classList.add('show');
+            else backToTop.classList.remove('show');
+        });
+        backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    </script>
+
+</body>
+</html>
